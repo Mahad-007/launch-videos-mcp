@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "launch-videos",
+  "version": "1.0.0",
+  "description": "Launch video teasers for software products, made from the product's website.",
+  "homepage": "https://launchvideos.app",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.launchvideos/launch-videos",
+  "title": "Launch Videos",
+  "description": "Launch video teasers for software products, made from the product's website.",
+  "version": "1.0.0",
+  "websiteUrl": "https://launchvideos.app",
+  "repository": { "url": "https://github.com/Mahad-007/launch-videos-mcp", "source": "github" },
+  "icons": [{ "src": "https://launchvideos.app/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://launchvideos.app/mcp" }]
+}

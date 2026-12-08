@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "launch-videos": { "type": "http", "url": "https://launchvideos.app/mcp" }
+  }
+}

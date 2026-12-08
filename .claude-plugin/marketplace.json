@@ -1,0 +1,11 @@
+{
+  "name": "launch-videos",
+  "owner": { "name": "Launch Videos", "email": "films@launchvideos.app", "url": "https://launchvideos.app" },
+  "plugins": [
+    {
+      "name": "launch-videos",
+      "source": "./",
+      "description": "Make a launch video teaser for your software product from its website."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "launch-videos",
+  "displayName": "Launch Videos",
+  "version": "1.0.0",
+  "description": "Make a launch video teaser for your software product from its website, right in Claude: plan, storyboard, key stills and a moving opening clip.",
+  "author": { "name": "Launch Videos", "email": "films@launchvideos.app", "url": "https://launchvideos.app" },
+  "homepage": "https://launchvideos.app",
+  "repository": "https://github.com/Mahad-007/launch-videos-mcp",
+  "license": "MIT",
+  "keywords": ["launch video", "product video", "promo video", "teaser", "storyboard", "product hunt", "marketing", "saas", "mcp"]
+}
