@@ -12,6 +12,7 @@
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=app.launchvideos"><img alt="MCP Registry" src="https://img.shields.io/badge/MCP_Registry-app.launchvideos%2Flaunch--videos-0B0D12"></a>
   <img alt="Transport" src="https://img.shields.io/badge/transport-streamable_HTTP-FFD23F">
   <img alt="Auth" src="https://img.shields.io/badge/auth-none-2ea44f">
+  <a href="https://mcptry.com/servers/app.launchvideos/launch-videos"><img alt="mcptry" src="https://mcptry.com/badge/app.launchvideos/launch-videos"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
 
