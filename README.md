@@ -13,6 +13,7 @@
   <img alt="Transport" src="https://img.shields.io/badge/transport-streamable_HTTP-FFD23F">
   <img alt="Auth" src="https://img.shields.io/badge/auth-none-2ea44f">
   <a href="https://mcptry.com/servers/app.launchvideos/launch-videos"><img alt="mcptry" src="https://mcptry.com/badge/app.launchvideos/launch-videos"></a>
+  <a href="https://mcpservers.org/servers/mahad-007/launch-videos-mcp"><img alt="Listed on mcpservers.org" src="https://mcpservers.org/badge.svg"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
 
