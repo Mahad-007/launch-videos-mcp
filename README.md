@@ -17,6 +17,8 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
 
+**Using ChatGPT?** [Install the Launch Videos plugin](https://chatgpt.com/plugins/plugin_asdk_app_6b17c87725808191be656777da845eb5) from its directory. Every other client connects to:
+
 ```
 https://launchvideos.app/mcp
 ```
@@ -66,10 +68,10 @@ claude plugin install launch-videos@launch-videos
 ```
 </details>
 
-<details>
-<summary><b>ChatGPT</b></summary>
+<details open>
+<summary><b>ChatGPT and Codex</b></summary>
 
-Settings → Apps → Advanced → Developer mode → Create app → MCP server URL `https://launchvideos.app/mcp`, authentication: none.
+Install it from ChatGPT's plugin directory: **[Launch Videos in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b17c87725808191be656777da845eb5)**. No custom server to add. The same listing works in Codex. [What to ask and what you get](https://launchvideos.app/chatgpt).
 </details>
 
 <details>
