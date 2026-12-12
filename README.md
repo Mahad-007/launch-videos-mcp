@@ -44,7 +44,7 @@
 
 The general endpoint for other clients, `https://launchvideos.app/mcp`, has the same brief tools.
 
-**Using ChatGPT?** [Install the Launch Videos plugin](https://chatgpt.com/plugins/plugin_asdk_app_6b17c87725808191be656777da845eb5) from its directory.
+**Using Claude?** [Launch Videos in the Claude directory](https://claude.ai/directory/launch-videos). **Using ChatGPT?** [Install the Launch Videos plugin](https://chatgpt.com/plugins/plugin_asdk_app_6b17c87725808191be656777da845eb5) from its directory.
 
  launchvideos.app.
 
@@ -55,7 +55,7 @@ The server is remote (streamable HTTP) and needs no authentication.
 <details open>
 <summary><b>Claude (claude.ai, Claude Desktop)</b></summary>
 
-Settings → Connectors → search the directory for Launch Videos, or Add custom connector → URL `https://launchvideos.app/mcp/claude`.
+Add **[Launch Videos from the Claude directory](https://claude.ai/directory/launch-videos)**, or Settings → Connectors → Add custom connector → URL `https://launchvideos.app/mcp/claude`.
 </details>
 
 <details open>
