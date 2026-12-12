@@ -1,11 +1,16 @@
 {
   "name": "launch-videos",
-  "owner": { "name": "Launch Videos", "email": "films@launchvideos.app", "url": "https://launchvideos.app" },
+  "owner": {
+    "name": "Launch Videos",
+    "email": "films@launchvideos.app",
+    "url": "https://launchvideos.app"
+  },
+  "description": "Launch Videos: direct launch videos for software products from their website.",
   "plugins": [
     {
       "name": "launch-videos",
       "source": "./",
-      "description": "Make a launch video teaser for your software product from its website."
+      "description": "Direct a launch video from your product's website: script, storyboard and a full launch film brief Claude Code can render."
     }
   ]
 }

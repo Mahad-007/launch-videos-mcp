@@ -1,6 +1,6 @@
 {
   "name": "launch-videos",
   "version": "1.0.0",
-  "description": "Launch video teasers for software products, made from the product's website.",
+  "description": "Launch film briefs for software products, written from the product's website: story, music, direction, a timed shot plan and build rules.",
   "mcpServers": { "launch-videos": { "httpUrl": "https://launchvideos.app/mcp" } }
 }

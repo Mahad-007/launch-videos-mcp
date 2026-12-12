@@ -1,11 +1,29 @@
 {
   "name": "launch-videos",
   "displayName": "Launch Videos",
-  "version": "1.0.0",
-  "description": "Make a launch video teaser for your software product from its website, right in Claude: plan, storyboard, key stills and a moving opening clip.",
-  "author": { "name": "Launch Videos", "email": "films@launchvideos.app", "url": "https://launchvideos.app" },
-  "homepage": "https://launchvideos.app",
+  "version": "2.0.0",
+  "description": "Direct a launch video for your software product: a script and storyboard in chat, and a full launch film brief written from its website in about 15 seconds (story, music, direction, timed shot plan, sound plan, build rules) that Claude Code can render.",
+  "author": {
+    "name": "Launch Videos",
+    "email": "films@launchvideos.app",
+    "url": "https://launchvideos.app"
+  },
+  "homepage": "https://launchvideos.app/claude",
   "repository": "https://github.com/Mahad-007/launch-videos-mcp",
   "license": "MIT",
-  "keywords": ["launch video", "product video", "promo video", "teaser", "storyboard", "product hunt", "marketing", "saas", "mcp"]
+  "keywords": [
+    "launch video",
+    "product video",
+    "promo video",
+    "video script",
+    "storyboard",
+    "shot list",
+    "video brief",
+    "product hunt",
+    "feature announcement",
+    "saas",
+    "motion graphics",
+    "marketing"
+  ],
+  "privacyPolicyUrl": "https://launchvideos.app/privacy"
 }
