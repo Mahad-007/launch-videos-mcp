@@ -25,5 +25,6 @@
     "motion graphics",
     "marketing"
   ],
-  "privacyPolicyUrl": "https://launchvideos.app/privacy"
+  "privacyPolicyUrl": "https://launchvideos.app/privacy",
+  "icon": ".claude-plugin/icon.png"
 }
