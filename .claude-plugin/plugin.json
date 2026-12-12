@@ -1,7 +1,7 @@
 {
   "name": "launch-videos",
   "displayName": "Launch Videos",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Direct a launch video for your software product: a script and storyboard in chat, and a full launch film brief written from its website in about 15 seconds (story, music, direction, timed shot plan, sound plan, build rules) that Claude Code can render.",
   "author": {
     "name": "Launch Videos",

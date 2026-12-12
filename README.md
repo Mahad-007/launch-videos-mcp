@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" width="96" height="96" alt="Launch Videos logo">
+  <img src=".claude-plugin/icon.png" width="96" height="96" alt="Launch Videos logo">
 </p>
 
 <h1 align="center">Launch Videos: plugin and MCP server</h1>
