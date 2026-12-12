@@ -26,5 +26,8 @@
     "marketing"
   ],
   "privacyPolicyUrl": "https://launchvideos.app/privacy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://launchvideos.app/contact",
+  "documentationUrl": "https://launchvideos.app/claude",
+  "termsOfServiceUrl": "https://launchvideos.app/terms"
 }
